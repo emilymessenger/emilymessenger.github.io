@@ -1,0 +1,227 @@
+Emily Messenger<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" type="text/css" href="portfolio.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <nav>
+  <div class="left">
+    <a href="#hero">Emily Messenger</a>
+  </div>
+
+  <div class="right">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+  <section id="hero">
+    <div class="bio">
+<div class="word-cycle">
+  <span>Biomedical Engineer</span>
+  <span>Computational Neuroscience Researcher</span>
+  <span>Software Engineer</span>
+</div>
+    <h1>Emily Messenger</h1>
+    <p>I work at the intersection of computer science and neuroscience, where I believe fields like computational neuroscience and bioinformatics will yield cutting-edge technologies and ultimately—invaluable healthcare solutions. </p>
+</div>
+<div class="pic">
+    <img src="IMG_0678.jpg" alt="">
+</div>
+  </section>
+  
+  <div class="logo-slider">
+  <div class="logo-track">
+    <img src="https://cmh-edu.canto.com/rest/v/CMBrandPortal/binaryv2/image/cvlo57hdn940h1g5o4cm9v5f7u/B4dy3uEr9LThr6e-EollFnbDMdo/m800/t0963/800" alt="">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/University_of_Kansas_School_of_Engineering_logo.svg/2560px-University_of_Kansas_School_of_Engineering_logo.svg.png" alt="">
+    <img src="https://images.squarespace-cdn.com/content/v1/58c7f0641b10e32dd8e9c08b/9aae3c08-6954-48d7-8496-46a79763a52e/Boston+Children%27s.png" alt="">
+    <img src="https://www.pngkey.com/png/full/233-2335859_harvard-med-school-logo-01-physician.png" alt="">
+    <!-- repeat logos for smooth loop -->
+    <img src="https://cmh-edu.canto.com/rest/v/CMBrandPortal/binaryv2/image/cvlo57hdn940h1g5o4cm9v5f7u/B4dy3uEr9LThr6e-EollFnbDMdo/m800/t0963/800" alt="">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/University_of_Kansas_School_of_Engineering_logo.svg/2560px-University_of_Kansas_School_of_Engineering_logo.svg.png" alt="">
+    <img src="https://images.squarespace-cdn.com/content/v1/58c7f0641b10e32dd8e9c08b/9aae3c08-6954-48d7-8496-46a79763a52e/Boston+Children%27s.png" alt="">
+     <img src="https://www.pngkey.com/png/full/233-2335859_harvard-med-school-logo-01-physician.png" alt="">
+  </div>
+</div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      From a young age, I've been infatuated with the brain. In high school, I spent several summers interning at the
+      University of Kansas Medical Center. I investigated the implications of the amyloid-β protein for Alzheimer's disease and the relationship between the gastrointestinal system and
+      spinal cord injury.<br>
+      <br>
+
+      As I headed to college, I began to notice the remarkable parallels between principles of computation and biological cognition. Since then, I've been exploring how those inquiries might inform or 
+      advance each other. As a Student Researcher at the Children's Mercy Research Institute, I'm studying normative and non-normative brain development among neonates through the creation of
+      the functional connectome: a quantitative representation of the relationship between brain regions and the composition of their networks. I'm grateful for the opportunity to continue this kind of
+      work in the fall of 2026 at Boston Children's Hospital and Harvard Medical School, where I'll use deep learning techniques to study fetal development.
+        <br>
+        <br>
+      Outside of the lab, I spend my time listening to Clairo and caring for my ever-growing collection of houseplants!
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+  <!-- Project 1 -->
+  <div class="project-card">
+    <img src="https://www.dicardiology.com/sites/default/files/imce-users/ud61/2020-02/TeraRecon_Envoy_AI_automated_MRI_RSNA19_Staff_DF.jpeg">
+    <div class="project-content">
+      <h3>CardioPathNet</h3>
+      <p>
+        A machine learning model that implements a U-Net style convolutional neural network to predict the presence of cardiovascular pathologies using cardiac MRI data.
+      </p>
+
+      <div class="tags">
+        <span>Python</span>
+        <span>PyTorch</span>
+        <span>NumPy</span>
+        <span>NiBabel</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 2 -->
+  <div class="project-card">
+    <img src="https://www.humanconnectome.org/storage/app/media/news/2013/03/FunctionalConnectivity_RightHemisphere_Parietal-1024x819.png">
+    <div class="project-content">
+      <h3>NeoFlow</h3>
+      <p>
+        An optimal pre- and post-processing workflow for reconstructing brain networks to create individual connectomes from neonatal rs-fMRI data​. 
+      </p>
+
+      <div class="tags">
+        <span>Python</span>
+        <span>NumPy</span>
+        <span>NiBabel</span>
+        <span>NiPype</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 3 -->
+  <div class="project-card">
+    <img src="https://images.unsplash.com/photo-1551033406-611cf9a28f67?q=80&w=2070" alt="Data Visualization Project">
+    <div class="project-content">
+      <h3>Discord Music Bot</h3>
+      <p>
+        Users can play, stop, resume, skip, or queue additional songs as they listen from their Discord channel. Created during Women in Computing's annual Mini Hackathon.
+      </p>
+
+      <div class="tags">
+        <span>Python</span>
+        <span>Discord API</span>
+        <span>YouTube API</span>
+      </div>
+
+      <div class="links">
+        <a href="https://devpost.com/software/baddie_bot" target="_blank">View Project</a>
+        <a href="https://github.com/Bluuto05/WIC_Discord_Bot" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </div>
+  </section>
+  
+  <section id="resume">
+    <div class="resume-details">
+    <h2>Resume</h2>
+    <div class="resume-title">
+    <p><i class="fa-solid fa-user-graduate"></i> Education</p>
+  </div>
+  <div class="institution">
+    <p>University of Kansas</p>
+  </div>
+  <div class="degree">
+        <p>B.S. in Applied Computing: 4.0 GPA, B.A. in Mathematics: 4.0 GPA</p>
+    </div>
+    <div class="dates">
+        <p>Aug. 2025 - May 2028</p>
+    </div>
+
+    <div class="institution">
+    <p>Northeastern University</p>
+  </div>
+  <div class="degree">
+        <p>B.S. in Computer Science and Behavioral Neuroscience: 4.0 GPA</p>
+    </div>
+    <div class="dates">
+        <p>Aug. 2024 - May 2025</p>
+        </div>
+    <div class="resume-title">
+        <p><i class="fa-solid fa-briefcase"></i> Experience</p>
+    </div>
+    <div class="institution">
+    <p>Incoming Research Co-op</p>
+  </div>
+  <div class="degree">
+        <p>Boston Children's Hospital and Harvard Medical School | NeuroIm Lab</p>
+    </div>
+    <div class="dates">
+        <p>Fall 2026</p>
+        </div>
+    <div class="institution">
+    <p>Research Assistant</p>
+  </div>
+  <div class="degree">
+        <p>Institute for Information Sciences | Shontz Lab</p>
+    </div>
+    <div class="dates">
+        <p>Sep. 2025 - Present</p>
+        </div>
+    <div class="institution">
+    <p>Summer Scholar/Student Researcher</p>
+  </div>
+  <div class="degree">
+        <p>Children's Mercy Research Institute | Advanced Neuroimaging Lab</p>
+    </div>
+    <div class="dates">
+        <p>June 2025 - Present</p>
+        </div>
+    <div class="institution">
+    <p>Research Assistant</p>
+  </div>
+  <div class="degree">
+        <p>Northeastern University | Language and Mind Lab</p>
+    </div>
+    <div class="dates">
+        <p>Jan. 2025 - May 2025</p>
+        </div>
+    <div class="resume-title">
+        <p><i class="fa-solid fa-code"></i> Technical Skills</p>
+    </div>
+    <p>Languages: Python, Java, MATLAB, Bash, Racket, VHDL, HTML/CSS</p>
+    <p>Frameworks: FSL, AFNI</p>
+    <p>Developer Tools: GitHub, VS Code, Eclipse, SLURM</p>
+    <p>Libraries: NiPype, NiBabel, Matplotlib, NumPy, PyTorch, Brain Connectivity Toolbox, Statistics and Machine Learning Toolbox</p>
+</div>
+<div class="resume-download">
+  <a href="emilymessenger_CCN_resume.pdf" download="emilymessenger_resume.pdf" download class="btn">
+    <i class="fa fa-download"></i> Download
+  </a>
+</div>
+
+
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-title">
+  <i class="fa-solid fa-envelope"></i>
+  <a href="mailto:emilymessenger@ku.edu">emilymessenger@ku.edu</a>
+</div>
+    <div class="contact-title">
+  <i class="fa-brands fa-linkedin"></i>
+  <a href="https://linkedin.com/in/emily-messenger/" target="_blank">
+    linkedin.com/in/emily-messenger/
+  </a>
+  </section>
+</body>
+</html>
